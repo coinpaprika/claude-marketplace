@@ -46,13 +46,15 @@ The old REST path for pools on a single DEX, `/networks/{network}/dexes/{dex}/po
 
 ## API key
 
-Every tool works without a key except `getTokenOHLCV`, `getTokenIndicator` and `getPoolTransactions`, which run on your own Dev, Pro or Enterprise key and never on ours. To use it, set the key in the environment you start Claude Code from:
+Every tool works without a key except `getTokenOHLCV`, `getTokenIndicator` and `getPoolTransactions`, which run on your own Dev, Pro or Enterprise key and never on ours. Without a key those tools answer `DP401_API_KEY_REQUIRED` and the agent falls back to `getPoolOHLCV`, `getPoolIndicator` or `getPoolDetails`.
+
+The plugin connects without a key. To run those three tools on your key, add the hosted server yourself with the key in the `Authorization` header, on its own:
 
 ```bash
-export DEXPAPRIKA_API_KEY=YOUR_API_KEY
+claude mcp add --transport http dexpaprika-key https://mcp.dexpaprika.com/streamable-http --header "Authorization: YOUR_API_KEY"
 ```
 
-The plugin sends it to the hosted server as the `Authorization` header. The server reads it when the session opens, so restart Claude Code after setting or changing it. Without it the plugin connects as before, and those tools answer `DP401_API_KEY_REQUIRED`; the agent then falls back to `getPoolOHLCV`, `getPoolIndicator` or `getPoolDetails`.
+The server reads the key when the session opens, so restart Claude Code after adding it.
 
 Get a key at [console.dexpaprika.com](https://console.dexpaprika.com). Plans and current quotas are on [pricing](https://dexpaprika.com/api/pricing), and the [hosted MCP guide](https://docs.dexpaprika.com/ai-integration/hosted-mcp-server#your-own-api-key-for-token-ohlcv) covers the details.
 

@@ -57,7 +57,7 @@ cd claude-marketplace
 
 **4 skills**: Token Security Analyzer, Technical Analyzer, Batch Token Price Lookup, Trending Pools Analyzer
 
-**No API key needed to start**: every tool works without one except `getTokenOHLCV`, `getTokenIndicator` and `getPoolTransactions`, which run on your own Dev, Pro or Enterprise key. Set `DEXPAPRIKA_API_KEY` in the environment you start Claude Code from and the plugin sends it; without it the plugin connects exactly as before. Keys are at [console.dexpaprika.com](https://console.dexpaprika.com), plans and current quotas on [pricing](https://dexpaprika.com/api/pricing).
+**No API key needed to start**: every tool works without one except `getTokenOHLCV`, `getTokenIndicator` and `getPoolTransactions`, which run on your own Dev, Pro or Enterprise key. To use your key, add the hosted server with it yourself (see the plugin README); the plugin connects without one. Keys are at [console.dexpaprika.com](https://console.dexpaprika.com), plans and current quotas on [pricing](https://dexpaprika.com/api/pricing).
 
 ## Updating
 
