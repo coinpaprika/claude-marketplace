@@ -3,7 +3,7 @@
 Official Claude Code plugins for **CoinPaprika** and **DexPaprika**: crypto market data and DeFi analytics, no API key needed to start.
 
 - **CoinPaprika**: 12,000+ cryptocurrencies, 350+ exchanges, 31 MCP tools
-- **DexPaprika**: 36 blockchains, 36M+ pools, 20 MCP tools
+- **DexPaprika**: 35 blockchains, 36M+ pools, 20 MCP tools
 
 Both APIs have a free tier that works without an API key. Paid plans raise the quotas; see the rate limits below.
 
@@ -45,7 +45,7 @@ cd claude-marketplace
 ### DexPaprika Plugin
 
 **20 MCP tools** for decentralized exchange data:
-- Token prices and details across 36 blockchains
+- Token prices and details across 35 blockchains
 - Liquidity pool discovery, filtering, and details
 - OHLCV charts for any pool, and USD candles for a token across all its pools (with your Dev or Pro key)
 - RSI, EMA, MACD, Bollinger Bands and VWAP computed by the API, for pools and, with your Dev or Pro key, tokens
