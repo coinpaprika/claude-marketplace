@@ -2,6 +2,19 @@
 
 Cryptocurrency market data for 12,000+ cryptocurrencies and 350+ exchanges via the CoinPaprika MCP server.
 
+## Install
+
+```
+/plugin install coinpaprika --marketplace coinpaprika/claude-marketplace
+```
+
+On Claude Code older than 2.1.275, add the marketplace first:
+
+```
+/plugin marketplace add coinpaprika/claude-marketplace
+/plugin install coinpaprika@coinpaprika-plugins
+```
+
 ## What's Included
 
 - **31 MCP tools**: prices, tickers, OHLCV, exchanges, contract lookups, tags, search, price converter
@@ -103,4 +116,4 @@ Use `search` or `resolveId` if unsure of the correct ID.
 
 ## Privacy
 
-This plugin connects to the hosted CoinPaprika MCP server at `mcp.coinpaprika.com`. See the [CoinPaprika privacy policy](https://coinpaprika.com/privacy-policy/) for details on what data is collected, how it is used, and how long it is retained.
+This plugin connects to the hosted CoinPaprika MCP server at `mcp.coinpaprika.com`. The [MCP server privacy notice](https://docs.coinpaprika.com/mcp-privacy) says what the server stores, why, and how long each kind of record is kept. The [CoinPaprika privacy policy](https://coinpaprika.com/privacy-policy) covers the website and the API.

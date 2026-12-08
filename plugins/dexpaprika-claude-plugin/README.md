@@ -2,6 +2,19 @@
 
 DeFi data across 35 blockchains, 36M+ liquidity pools, and 33M+ tokens via the DexPaprika MCP server.
 
+## Install
+
+```
+/plugin install dexpaprika --marketplace coinpaprika/claude-marketplace
+```
+
+On Claude Code older than 2.1.275, add the marketplace first:
+
+```
+/plugin marketplace add coinpaprika/claude-marketplace
+/plugin install dexpaprika@coinpaprika-plugins
+```
+
 ## What's Included
 
 - **20 MCP tools**: tokens, pools, OHLCV, technical indicators, transactions, search, batch prices
