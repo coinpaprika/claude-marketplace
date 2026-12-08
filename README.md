@@ -104,7 +104,6 @@ claude-marketplace/
 │   ├── coinpaprika-claude-plugin/
 │   │   ├── .claude-plugin/
 │   │   │   └── plugin.json                 # Plugin manifest (31 MCP tools)
-│   │   ├── .mcp-hosted.json                # MCP server connection
 │   │   ├── agents/
 │   │   │   └── crypto-analyst.md           # Market analyst agent
 │   │   ├── skills/
