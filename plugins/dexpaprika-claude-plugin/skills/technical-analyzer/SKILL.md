@@ -18,20 +18,20 @@ Analyzes OHLCV data across multiple timeframes to identify candlestick patterns,
 
 Use DexPaprika MCP tools:
 
-1. `getCapabilities(rationale)` - Load network synonyms for input normalization
+1. `getCapabilities()` - Load network synonyms for input normalization
 2. `getPoolOHLCV(network, pool_address, start, interval, limit)` - Fetch candle data
    - `start` is easiest as an offset from now: `-24h`, `-7d`
    - Intervals: `1m`, `5m`, `10m`, `15m`, `30m`, `1h`, `6h`, `12h`, `24h`
    - Up to 1000 candles per request
    - Fetch 100+ candles for robust pattern detection
    - For a token rather than one pair, `getTokenOHLCV(network, token_address, start, interval, limit)` returns USD candles across all its pools. It needs the user's Dev or Pro key; on `DP401_API_KEY_REQUIRED` or `DP403_PLAN_REQUIRED`, use `getPoolOHLCV` on the token's most liquid pool and say so
-3. `getPoolIndicator(network, pool_address, indicator, interval, start, rationale)` - RSI, EMA, MACD, Bollinger Bands or VWAP, computed by the API from the pool's completed candles
+3. `getPoolIndicator(network, pool_address, indicator, interval, start)` - RSI, EMA, MACD, Bollinger Bands or VWAP, computed by the API from the pool's completed candles
    - `indicator`: `rsi`, `ema`, `macd`, `bbands` or `vwap`; always pass `interval`
    - Send only that indicator's parameters: `period` for rsi, ema, bbands and vwap; `fast_period`, `slow_period` and `signal_period` for macd; `std_dev` for bbands. Any other is refused with 400
    - For one USD series across all of a token's pools, `getTokenIndicator(network, token_address, indicator, ...)`. It needs the user's Dev or Pro key; on `DP401_API_KEY_REQUIRED` or `DP403_PLAN_REQUIRED`, use `getPoolIndicator` on the token's most liquid pool and say so
-4. `getPoolDetails(network, pool_address, rationale)` - Current pool state and volume
-5. `getPoolTransactions(network, pool_address, rationale)` - Recent trading activity
-6. `getTokenDetails(network, token_address, rationale)` - Token context
+4. `getPoolDetails(network, pool_address)` - Current pool state and volume
+5. `getPoolTransactions(network, pool_address)` - Recent trading activity
+6. `getTokenDetails(network, token_address)` - Token context
 
 **Indicators come from the API.** Read RSI, EMA, MACD, Bollinger Bands and VWAP from `getPoolIndicator` rather than computing them from candles, so the numbers match what the user sees elsewhere. Use `getPoolOHLCV` for what only candles show: candlestick patterns, support and resistance, trend structure and volume. RSI, EMA and MACD are smoothed, so pass a `start` ten or more periods before the values you rely on (`-7d` at `1h`).
 
@@ -123,7 +123,3 @@ Data: DexPaprika | [N] candles analyzed | [timestamp]
 - Insufficient data → explain minimum candle requirement
 - Network not supported → list available networks via `getNetworks()`
 - Rate limited → suggest reducing timeframe scope
-
-## Required argument
-
-**Every tool requires a `rationale` argument.** It is a 20 to 500 character string saying what triggered the call and what you will do with the result, for example "User asked whether this token is a honeypot; fetching pool details to check liquidity depth." Omitting it fails the call with `-32602 Input validation error`.
