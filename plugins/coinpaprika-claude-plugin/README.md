@@ -17,7 +17,7 @@ On Claude Code older than 2.1.275, add the marketplace first:
 
 ## What's Included
 
-- **31 MCP tools**: prices, tickers, OHLCV, exchanges, contract lookups, tags, search, price converter
+- **30 MCP tools**: prices, tickers, OHLCV, exchanges, contract lookups, tags, search, price converter
 - **1 agent** (`@crypto-analyst`): market analysis, price trends, risk assessment
 - **1 skill** (`crypto-market-search`): search and discover coins
 
