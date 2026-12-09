@@ -44,6 +44,7 @@ On Claude Code older than 2.1.275, add the marketplace first:
 | `getTopTokens` | Top tokens on a network by volume, liquidity, transactions, FDV, or 24h price change |
 | `filterNetworkTokens` | Filter tokens by volume, liquidity, FDV, transactions, creation date |
 | `search` | Search tokens, pools, DEXes across all networks |
+| `submitFeedback` | Optional: report a problem back to the DexPaprika team |
 
 The old REST path for pools on a single DEX, `/networks/{network}/dexes/{dex}/pools`, was removed and returns HTTP 410. Pools on one DEX now come from `/networks/{network}/pools/search` with a `dex_name` filter, which takes the dex id (`uniswap_v3`) from `/networks/{network}/dexes`, matched case-insensitively. Passing the display name (`Uniswap V3`) returns HTTP 200 with an empty `results` array rather than an error, so a wrong value looks like a DEX with no pools. That endpoint returns rows under `results` with `has_next_page`/`next_cursor` pagination and a `volume_usd_24h` field, so there is no `pools` array, no `page_info` and no bare `volume_usd` on it.
 
