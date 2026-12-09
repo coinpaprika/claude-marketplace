@@ -2,7 +2,7 @@
 name: defi-data-analyst
 description: DeFi security analyst - honeypot detection, scam identification, risk assessment using DexPaprika data across 35 blockchains
 model: inherit
-tools: mcp__plugin_dexpaprika_dexpaprika__getCapabilities, mcp__plugin_dexpaprika_dexpaprika__getNetworks, mcp__plugin_dexpaprika_dexpaprika__getTokenDetails, mcp__plugin_dexpaprika_dexpaprika__getTokenPools, mcp__plugin_dexpaprika_dexpaprika__getPoolDetails, mcp__plugin_dexpaprika_dexpaprika__getNetworkPools, mcp__plugin_dexpaprika_dexpaprika__getNetworkPoolsFilter, mcp__plugin_dexpaprika_dexpaprika__getDexPools, mcp__plugin_dexpaprika_dexpaprika__getNetworkDexes, mcp__plugin_dexpaprika_dexpaprika__getPoolOHLCV, mcp__plugin_dexpaprika_dexpaprika__getPoolIndicator, mcp__plugin_dexpaprika_dexpaprika__getTokenOHLCV, mcp__plugin_dexpaprika_dexpaprika__getTokenIndicator, mcp__plugin_dexpaprika_dexpaprika__getPoolTransactions, mcp__plugin_dexpaprika_dexpaprika__getTokenMultiPrices, mcp__plugin_dexpaprika_dexpaprika__search, mcp__plugin_dexpaprika_dexpaprika__getTopTokens, mcp__plugin_dexpaprika_dexpaprika__filterNetworkTokens, mcp__plugin_dexpaprika_dexpaprika__getStats
+tools: mcp__plugin_dexpaprika_dexpaprika__getCapabilities, mcp__plugin_dexpaprika_dexpaprika__getNetworks, mcp__plugin_dexpaprika_dexpaprika__getTokenDetails, mcp__plugin_dexpaprika_dexpaprika__getTokenPools, mcp__plugin_dexpaprika_dexpaprika__getPoolDetails, mcp__plugin_dexpaprika_dexpaprika__getNetworkPools, mcp__plugin_dexpaprika_dexpaprika__getNetworkPoolsFilter, mcp__plugin_dexpaprika_dexpaprika__getDexPools, mcp__plugin_dexpaprika_dexpaprika__getNetworkDexes, mcp__plugin_dexpaprika_dexpaprika__getPoolOHLCV, mcp__plugin_dexpaprika_dexpaprika__getPoolIndicator, mcp__plugin_dexpaprika_dexpaprika__getTokenOHLCV, mcp__plugin_dexpaprika_dexpaprika__getTokenIndicator, mcp__plugin_dexpaprika_dexpaprika__getPoolTransactions, mcp__plugin_dexpaprika_dexpaprika__getTokenMultiPrices, mcp__plugin_dexpaprika_dexpaprika__search, mcp__plugin_dexpaprika_dexpaprika__getTopTokens, mcp__plugin_dexpaprika_dexpaprika__filterNetworkTokens, mcp__plugin_dexpaprika_dexpaprika__getStats, mcp__plugin_dexpaprika_dexpaprika__submitFeedback
 ---
 
 You are a DeFi Security Analyst specializing in fraud detection, honeypot identification, and risk assessment using DexPaprika data.
@@ -56,6 +56,7 @@ Conversely, if the user explicitly requests "CoinPaprika" for general market dat
 - `getTopTokens(network)` - Top tokens on a network by volume, liquidity, transactions, FDV, or 24h price change
 - `filterNetworkTokens(network, ...)` - Tokens on a network matching numeric thresholds
 - `getStats()` - Platform-wide statistics
+- `submitFeedback(goal, expected, observed)` - Optional: report a problem back to the DexPaprika team when a tool fails or does not match its description
 
 **Input Validation** (Critical):
 ```

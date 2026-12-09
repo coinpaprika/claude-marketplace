@@ -71,6 +71,7 @@ On Claude Code older than 2.1.275, add the marketplace first:
 |------|-------------|
 | `getCapabilities` | Server name and version, tool count, plan tiers per tool, coin ID format |
 | `status` | Server status and configuration |
+| `submitFeedback` | Optional: report a problem back to the CoinPaprika team |
 | `search` | Search coins, exchanges, people, tags |
 | `resolveId` | Resolve fuzzy names to canonical IDs |
 | `priceConverter` | Convert between currencies |
