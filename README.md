@@ -164,6 +164,14 @@ Per-minute limits differ per API: CoinPaprika allows 10 requests/second per IP, 
 
 **SDKs**: [Go](https://github.com/coinpaprika/coinpaprika-api-go-client) | [Python](https://github.com/coinpaprika/coinpaprika-api-python-client) | [Node.js](https://github.com/coinpaprika/coinpaprika-api-nodejs-client) | [PHP](https://github.com/coinpaprika/coinpaprika-api-php-client) | [Swift](https://github.com/coinpaprika/coinpaprika-api-swift-client) | [Kotlin](https://github.com/coinpaprika/coinpaprika-api-kotlin-client)
 
+## More from CoinPaprika and DexPaprika
+
+- The MCP servers these plugins use: [dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp), [coinpaprika-mcp](https://github.com/coinpaprika/coinpaprika-mcp)
+- DexPaprika SDKs: [Python](https://github.com/coinpaprika/dexpaprika-sdk-python), [TypeScript](https://github.com/coinpaprika/dexpaprika-sdk-ts), [Go](https://github.com/coinpaprika/dexpaprika-sdk-go), [PHP](https://github.com/coinpaprika/dexpaprika-sdk-php), [Rust](https://github.com/coinpaprika/dexpaprika-sdk-rust)
+- [Skills](https://github.com/coinpaprika/skills) for both APIs, for agents other than Claude Code
+
+If this project saves you time, a star on GitHub helps other developers find it.
+
 ## Support
 
 - [GitHub Issues](https://github.com/coinpaprika/claude-marketplace/issues)
